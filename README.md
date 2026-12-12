@@ -1,5 +1,3 @@
-![Shack - Infrastructure & Automation](./assets/profile-banner.jpeg)
-
 # Welcome to Shack Of No Return 👋
 
 **Homelab enthusiast · Linux · Infrastructure · Automation**
@@ -9,6 +7,8 @@ I enjoy building, automating, and maintaining self-hosted infrastructure. My pro
 As an IT professional by day, I also hate repetitive tasks. I enjoy cutting loose from mainstream media and services, exploring alternatives, and having control over the infrastructure I use.
 
 ---
+
+
 
 ## 🛠️ Technologies & Tools
 
@@ -31,9 +31,11 @@ As an IT professional by day, I also hate repetitive tasks. I enjoy cutting loos
 | Virtualisation | Proxmox, KVM, Libvirt |
 | Provisioning | Cloud-init |
 | Development | Git, GitHub, VS Code |
-| Terminal | Ghostty, Starship, Atuin, Yazi, Lazygit, btop |
+| Terminal | Ghostty, Starship |
 
 ---
+
+
 
 ## 🚀 Featured Projects
 
@@ -51,6 +53,8 @@ Projects from my public repositories.
 *Statuses could be out of date when I forget to update them (sorry).*
 
 ---
+
+
 
 ## 🏗️ Infrastructure Overview
 
@@ -74,22 +78,25 @@ A simplified view of how my infrastructure projects fit together:
                          Self-hosted Services
 ```
 
-The goal is to keep infrastructure configuration, provisioning, and application deployment reproducible and independently manageable.
+*My main goal is to keep infrastructure configuration, provisioning, and application deployment reproducible and independently manageable.*
 
 ---
+
+
 
 ## 🎯 Current Focus
 
-*In general, I like to experiment, make mistakes, try new setups, and apply what I learn in the real world!*
+- Building multi-environment Docker Swarm
+- Automating provisioning with Ansible
+- Improving virtual machine lifecycle management
+- Developing reusable Linux configuration and automation
+- Building tools that simplify Docker stack creation and deployment
 
-- Building a multi-environment Docker Swarm infrastructure.
-- Automating infrastructure provisioning with Ansible.
-- Improving virtual machine lifecycle management.
-- Developing reusable Linux configuration and automation.
-- Building tools that simplify Docker stack creation and deployment.
-- Documenting infrastructure and operational workflows.
+*Long story short. I like to experiment, make mistakes, try new setups, and apply what I learn in the real world!*
 
 ---
+
+
 
 ## 📊 GitHub Statistics
 
@@ -101,11 +108,15 @@ The goal is to keep infrastructure configuration, provisioning, and application 
 
 ---
 
+
+
 ## 📫 Find Me
 
 [![GitHub](https://img.shields.io/badge/GitHub-shackofnoreturn-181717?style=for-the-badge&logo=github)](https://github.com/shackofnoreturn)
 
 ---
+
+
 
 <p align="center">
   <i>If you're still reading, wow, thanks! Perhaps I should check your stuff out?</i>
